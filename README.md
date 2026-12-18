@@ -1,16 +1,22 @@
-# Banking Financial Performance & Peer Benchmarking — FY2025
+# Indian Banking Sector | FY2025 Financial Performance & Peer Benchmarking
+
+An end-to-end financial benchmarking project comparing four major Indian private sector banks — HDFC Bank, ICICI Bank, Axis Bank and Kotak Mahindra Bank — using Excel, PostgreSQL, SQL and Tableau.
+
+## Interactive Tableau Dashboard
+
+**[Explore the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/akanksha.giri/viz/Indian_Banking_Sector_FY2025_Peer_Benchmarking/Dashboard1)**
+
+The dashboard compares the banks across profitability, margins, operating efficiency and asset quality, highlighting differences in their FY2025 financial performance.
 
 ## Project Overview
 
-This project examines the FY2025 financial performance of four major Indian private sector banks: HDFC Bank, ICICI Bank, Axis Bank and Kotak Mahindra Bank.
+The project examines the FY2025 financial performance of four major Indian private sector banks using publicly reported financial information.
 
-The objective was to evaluate their relative performance across profitability, operating efficiency, asset quality, funding mix and capital adequacy using publicly reported financial information.
+The objective is to evaluate their relative performance across profitability, operating efficiency, asset quality, funding mix and capital adequacy.
 
-The analysis was conducted using PostgreSQL and SQL, with supporting financial calculations and reporting in Excel.
+The analysis was developed through financial calculations in Excel, database management and analytical queries in PostgreSQL, and interactive visualisation in Tableau.
 
 ## Business Objective
-
-The project addresses the following question:
 
 **How do the four banks compare in financial performance, operational efficiency, asset quality and capital strength, and what do these differences indicate about their respective financial positions?**
 
@@ -18,16 +24,16 @@ The analysis focuses on identifying performance differences rather than declarin
 
 ## Tools & Technologies
 
-- **PostgreSQL:** Database creation, data storage and financial analysis.
-- **SQL:** Aggregations, calculations, ratios, ranking and peer comparison.
-- **Microsoft Excel:** Financial data organisation, KPI calculations and benchmarking.
-- **Tableau:** Interactive dashboard development (in progress).
+- **Microsoft Excel:** Financial data organisation, KPI calculations and peer benchmarking.
+- **PostgreSQL:** Database creation, data storage and management.
+- **SQL:** Aggregations, financial calculations, ratios, ranking and peer comparisons.
+- **Tableau Public:** Interactive dashboard development and financial data visualisation.
 
 ## Dataset
 
 The dataset contains FY2025 financial observations for four banks across 18 financial metrics, representing 72 observations.
 
-The metrics cover:
+Metrics include:
 
 - Net Interest Income (NII)
 - Other Income and Operating Income
@@ -45,8 +51,6 @@ Financial figures and ratios were compiled from the banks' FY2025 annual reports
 
 ## Analytical Scope
 
-The SQL analysis examines:
-
 1. Net Interest Income and profitability.
 2. Operating efficiency and cost-to-income ratio.
 3. Pre-provision operating profit and provisions.
@@ -60,11 +64,10 @@ The SQL analysis examines:
 
 ## Key Findings
 
-- **ICICI Bank** recorded the highest ROA (2.23%) and ROE (16.17%) among the four banks.
-- **Kotak Mahindra Bank** reported the highest NIM (4.96%), CASA ratio (43.34%) and Tier 1 Capital Ratio (21.10%).
-- **HDFC Bank** had the highest Net Interest Income (₹1,22,670.10 crore), reflecting its scale of operations.
-- **Axis Bank** recorded the lowest Gross NPA (1.28%) and Net NPA (0.33%) ratios in the dataset.
-- Operating efficiency varied across the banks, with ICICI Bank recording the lowest cost-to-income ratio (38.64%).
+- **HDFC Bank – Scale:** Highest Net Interest Income at ₹1,22,670.10 crore.
+- **ICICI Bank – Profitability and Efficiency:** Highest ROA (2.23%) and ROE (16.17%), alongside the lowest cost-to-income ratio (38.64%).
+- **Kotak Mahindra Bank – Margins and Funding:** Highest NIM (4.96%), CASA ratio (43.34%) and Tier 1 Capital Ratio (21.10%).
+- **Axis Bank – Asset Quality:** Lowest Gross NPA (1.28%) and Net NPA (0.33%) ratios.
 
 The findings indicate that performance varies by financial dimension, with no single bank leading across all indicators.
 
@@ -76,11 +79,15 @@ The findings indicate that performance varies by financial dimension, with no si
 - The comparison covers four banks and one financial year; findings should not be interpreted as a complete assessment of the Indian banking sector.
 - Relationships observed between indicators are descriptive and do not establish causation.
 
-## Project Files
+## Project Deliverables
 
-- `01_database_setup.sql` — Database and table creation, including data loading.
-- `2_financial_analysis.sql` — Financial analysis and peer comparison queries.
-- `Banking_Financial_Performance_Peer_Benchmarking_FY2025_Akanksha_giri.pdf` — Detailed financial benchmarking report.
+| Deliverable | File / Resource |
+|---|---|
+| Excel benchmarking workbook | `Excel/HDFC_Benchmarking_FY2025.xlsx` |
+| PostgreSQL database setup | `01_database_setup.sql` |
+| SQL financial analysis | `2_financial_analysis.sql` |
+| Interactive Tableau dashboard | [View on Tableau Public](https://public.tableau.com/app/profile/akanksha.giri/viz/Indian_Banking_Sector_FY2025_Peer_Benchmarking/Dashboard1) |
+| Financial benchmarking presentation PDF | `Reports/Banking_Financial_Performance_Peer_Benchmarking_FY2025_Akanksha_giri.pdf` |
 
 ## Sources
 
@@ -93,6 +100,10 @@ The analysis uses publicly available FY2025 annual reports and financial disclos
 
 Official source links and relevant report page references are documented in the project report.
 
-## Project Status
+## Author
 
-**SQL analysis and financial benchmarking report completed. Tableau dashboard development in progress.**
+**Akanksha Giri**
+
+Finance | Financial Analysis | Business Intelligence | Data Analytics
+
+[GitHub](https://github.com/akanksha-giri) · [Tableau Public](https://public.tableau.com/app/profile/akanksha.giri)
