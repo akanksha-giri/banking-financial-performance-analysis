@@ -83,11 +83,11 @@ The findings indicate that performance varies by financial dimension, with no si
 
 | Deliverable | File / Resource |
 |---|---|
-| Excel benchmarking workbook | `Excel/HDFC_Benchmarking_FY2025.xlsx` |
-| PostgreSQL database setup | `01_database_setup.sql` |
-| SQL financial analysis | `2_financial_analysis.sql` |
-| Interactive Tableau dashboard | [View on Tableau Public](https://public.tableau.com/app/profile/akanksha.giri/viz/Indian_Banking_Sector_FY2025_Peer_Benchmarking/Dashboard1) |
-| Financial benchmarking presentation PDF | `Reports/Banking_Financial_Performance_Peer_Benchmarking_FY2025_Akanksha_giri.pdf` |
+| Excel benchmarking workbook | [Download Excel Workbook](Excel/HDFC_Benchmarking_FY2025.xlsx) |
+| PostgreSQL database setup | [View SQL Script](01_database_setup.sql) |
+| SQL financial analysis | [View SQL Analysis](2_financial_analysis.sql) |
+| Interactive Tableau dashboard | [Explore on Tableau Public](https://public.tableau.com/app/profile/akanksha.giri/viz/Indian_Banking_Sector_FY2025_Peer_Benchmarking/Dashboard1) |
+| Financial benchmarking report (PDF) | [View PDF Report](Reports/Banking_Financial_Performance_Peer_Benchmarking_FY2025_Akanksha_giri.pdf) |
 
 ## Sources
 
